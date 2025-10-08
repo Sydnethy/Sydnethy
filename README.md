@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Sydney J!
+# 👋 Hi there, I'm Sydney!
 
 👩🏻‍💻 Aspiring Software Developer/Engineer<br/>
 👩🏻‍🎓 BCIT CST Co-op Student<br/>
